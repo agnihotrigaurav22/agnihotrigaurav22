@@ -1,5 +1,5 @@
 <h2 align="center">Gaurav Agnihotri</h2>
-<p align="center"><code>BS Data Science @ IIT Madras</code> · <code>AI Intern @ Indian Army</code> · <code>Punjab, India</code></p>
+<p align="center"><code>Final Year Undergraduate @ IIT Madras</code> · <code>AI Intern @ Indian Army</code> · <code>Punjab, India</code></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/agnihotrigaurav659"><img src="https://img.shields.io/badge/linkedin-0d1117?style=flat-square&logo=linkedin&logoColor=white"/></a>
