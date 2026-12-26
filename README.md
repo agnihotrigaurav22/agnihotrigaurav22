@@ -1,5 +1,5 @@
 <p align="center">
-<img alt="Gaurav Agnihotri. Data Science undergraduate at IIT Madras. I build models that listen, look and read." src="https://www.gitskins.com/api/section/skin-hero?username=agnihotrigaurav22&skin=blueprint-cad&mode=dark" width="100%">
+<img alt="Gaurav Agnihotri. Data Science undergraduate at IIT Madras. I build models that listen, look and read." src="assets/hero.svg" width="100%">
 </p>
 
 <p align="center">
