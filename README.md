@@ -25,10 +25,10 @@ Try them live: <a href="https://huggingface.co/spaces/agnihotrigaurav22/music-ge
 More code: <a href="https://github.com/agnihotrigaurav22/Cinema-Audience-Forcasting-ML-Project">Cinema audience forecaster</a> &nbsp;/&nbsp; <a href="https://github.com/agnihotrigaurav22/AI-Fitness-Planner">AI fitness planner</a>
 </p>
 
-<table width="100%">
+<table>
 <tr>
-<th align="left" width="50%">Experience</th>
-<th align="left" width="50%">Recognition</th>
+<th align="left" width="423">Experience</th>
+<th align="left" width="423">Recognition</th>
 </tr>
 <tr>
 <td valign="top">
