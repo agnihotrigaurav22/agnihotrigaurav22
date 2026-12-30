@@ -18,11 +18,9 @@ Top 100 team in the Amazon ML Challenge 2026. 3rd of 866 in a Kaggle image super
 
 ### Tools
 
-| | |
-| :-- | :-- |
-| **Machine learning** | Python, PyTorch, scikit-learn, Hugging Face |
-| **Data** | SQL, Pandas, NumPy |
-| **Web** | Flask, FastAPI, Vue |
+- **Machine learning**: Python, PyTorch, scikit-learn, Hugging Face
+- **Data**: SQL, Pandas, NumPy
+- **Web**: Flask, FastAPI, Vue
 
 ### Experience
 
